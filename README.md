@@ -284,16 +284,6 @@ Mar 2026 - Jul 2026
 
 
 
-
-
-
-
-
-
-
-
-
-
 <div align="center">
 
 <img width="100%" src="./profile-banner.png" alt="Yash Pandey — Software Engineer | Business AI | Generative and Agentic AI" />
@@ -331,7 +321,7 @@ Mar 2026 - Jul 2026
 | Machine learning, NLP and model evaluation | API integration, stateful workflows and testing |
 | Semantic retrieval and human-in-the-loop workflows | Intelligent automation and application interfaces |
 
-**Professional journey:** Calsoft — virtualization and VM migration exposure → LTIMindtree Orchard Training (AI Services) → Software Engineer, Business AI.
+**Professional journey:** Calsoft — exposure to virtualization, VM migration and AI/ML integration → LTIMindtree Orchard Training (AI Services) → Software Engineer, Business AI.
 
 ---
 
@@ -487,7 +477,7 @@ Mar 2026 - Jul 2026
 | :--- | :--- | :--- |
 | Nov 2026 – Present | **LTIMindtree · Software Engineer** | Business AI domain; AI-enabled business solutions |
 | Aug – Nov 2026 | **LTIMindtree · Graduate Engineer Trainee** | Completed three-month Orchard Training Program in AI Services |
-| Mar – Jul 2026 | **Calsoft Pvt. Ltd. · Software Engineering Intern** | Gained exposure to virtualization, VM migration and repositories; learned AI/ML integration, debugging and testing practices |
+| Mar – Jul 2026 | **Calsoft Pvt. Ltd. · Software Engineering Intern** | Gained exposure to virtualization, VM migration and repository workflows; explored AI/ML development, model integration, debugging and testing practices |
 | 2022 – 2026 | **G.L. Bajaj Institute of Technology & Management** | B.Tech CSE (AI & ML) |
 
 ---
@@ -496,8 +486,8 @@ Mar 2026 - Jul 2026
 
 | Recognition | Organization | Evidence |
 | :--- | :--- | :--- |
-| 🥈 Runner-up — Glitch Techfest 2024 | Gautam Buddha University | Hackathon achievement |
-| 🥈 Runner-up — Hackfest 2024 | GeeksforGeeks | Hackathon achievement |
+| 🥈 Runner-up — Glitch Techfest 2024 | Gautam Buddha University | [View certificate](https://drive.google.com/file/d/1LzZPL4JwQ6AvRjE2hTO8ZuBM5sVqJn5e/view) |
+| 🥈 Runner-up — Hackfest 2024 | GeeksforGeeks | [View certificate](https://drive.google.com/file/d/1Lk5cvUd8IjOk5nz2LruvGrfdtc6ODQ7y/view) |
 | 🎓 AWS Academy AI/ML Virtual Internship | AWS Academy | [Credential](https://www.credly.com/badges/8e2180ec-fc8c-4691-bf83-b71ed4f187d5/linked_in_profile) |
 | ☁️ Generative AI Apps with Gemini and Streamlit | Google Cloud | [Skill badge](https://www.cloudskillsboost.google/public_profiles/20eadd09-a443-4f47-85d7-41c900b994e9/badges/8938001) |
 
@@ -547,17 +537,3 @@ Mar 2026 - Jul 2026
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;section=footer&amp;color=0:172554,45:6D28D9,100:0891B2" alt="Indigo and cyan gradient footer" />
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
