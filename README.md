@@ -294,58 +294,51 @@ Mar 2026 - Jul 2026
 
 
 
-
-
-
-
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=230&amp;color=0:172554,45:6D28D9,100:0891B2&amp;text=Yash%20Pandey&amp;fontColor=FFFFFF&amp;fontSize=58&amp;fontAlignY=38&amp;desc=Software%20Engineer%20%7C%20Business%20AI%20%7C%20GenAI%20%26%20Agents&amp;descSize=18&amp;descAlignY=59&amp;animation=fadeIn" alt="Yash Pandey — Software Engineer | Business AI | GenAI &amp; Agents" />
+<img width="100%" src="./profile-banner.png" alt="Yash Pandey — Software Engineer | Business AI | Generative and Agentic AI" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Software+Engineer+%40+LTIMindtree;Business+AI+%7C+Generative+AI;Agentic+AI+%7C+RAG+%7C+LLMs;Machine+Learning+%7C+Backend+Engineering" alt="Software Engineer at LTIMindtree | Business AI | Generative AI | RAG" />
 
-**Applied AI · Intelligent automation · Engineering for business impact**
+**Applied AI · Intelligent automation · Real-world business solutions**
 
 <a href="https://www.linkedin.com/in/yash-pandey-4a35ba281/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logoColor=white&amp;logo=linkedin" alt="LinkedIn" /></a>
 <a href="https://github.com/yashpandey1234"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logoColor=white&amp;logo=github" alt="GitHub" /></a>
 <a href="https://leetcode.com/u/princeofjaunpur12/"><img src="https://img.shields.io/badge/LeetCode-DB8A00?style=for-the-badge&amp;logoColor=white&amp;logo=leetcode" alt="LeetCode" /></a>
+<a href="https://www.linkedin.com/in/yash-pandey-4a35ba281/"><img src="https://img.shields.io/badge/Contact-DB2777?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Contact via LinkedIn" /></a>
 <img src="https://komarev.com/ghpvc/?username=yashpandey1234&amp;label=PROFILE%20VIEWS&amp;color=7C3AED&amp;style=for-the-badge" alt="Profile views" />
 
-<!-- For a dedicated public professional email, see the commented badge in the contact section below. -->
+
 </div>
 
 ---
 
 ## 👨‍💻 Engineering profile
 
-```yaml
-name: Yash Pandey
-role: Software Engineer
-company: LTIMindtree
-team_domain: Business AI
-education: B.Tech CSE (Artificial Intelligence & Machine Learning)
+<div align="center">
 
-focus:
-  - LLM-powered business applications
-  - Agentic AI, RAG and model integration
-  - Machine learning, NLP and backend APIs
-  - Stateful workflows, retrieval and human review
+<img src="https://img.shields.io/badge/Software%20Engineer-2563EB?style=for-the-badge&amp;logo=codeblocks&amp;logoColor=white" alt="Software Engineer" />
+<img src="https://img.shields.io/badge/LTIMindtree-6D28D9?style=for-the-badge" alt="LTIMindtree" />
+<img src="https://img.shields.io/badge/Business%20AI-0D9488?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Business AI" />
 
-background:
-  - AI Services | Orchard Training Program
-  - Software Engineering Internship | Calsoft
-  - Learning exposure to virtualization and VM migration
-```
+</div>
 
-I build prototypes that connect AI models, retrieval pipelines, workflow orchestration and application interfaces to address practical business problems. My interests include trustworthy AI, model evaluation, knowledge-grounded assistants and intelligent process automation.
+> **Software Engineer in Business AI**, with a B.Tech background in Computer Science (AI & ML). I build LLM-powered applications, agentic workflows and retrieval-augmented systems for practical business use cases.
+
+| 🧠 AI engineering focus | ⚙️ Software engineering focus |
+| :--- | :--- |
+| Generative AI, LLMs, RAG and AI agents | Python, REST APIs and backend development |
+| Machine learning, NLP and model evaluation | API integration, stateful workflows and testing |
+| Semantic retrieval and human-in-the-loop workflows | Intelligent automation and application interfaces |
+
+**Professional journey:** Calsoft — virtualization and VM migration exposure → LTIMindtree Orchard Training (AI Services) → Software Engineer, Business AI.
 
 ---
 
 ## 🧰 Technical skills
 
 <div align="center">
-<h3>🤖 Generative AI, LLMs & Agentic Engineering</h3>
+<h3>🤖 GenAI, LLMs &amp; Agents</h3>
 
 <a href="https://docs.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&amp;logoColor=white&amp;logo=langchain" alt="LangChain" /></a>
 <a href="https://docs.langchain.com/oss/python/langgraph/overview"><img src="https://img.shields.io/badge/LangGraph-147D77?style=flat-square&amp;logoColor=white&amp;logo=langchain" alt="LangGraph" /></a>
@@ -353,60 +346,35 @@ I build prototypes that connect AI models, retrieval pipelines, workflow orchest
 <a href="https://ai.google.dev/gemini-api/docs"><img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&amp;logoColor=white&amp;logo=googlegemini" alt="Google Gemini" /></a>
 <a href="https://platform.openai.com/docs"><img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&amp;logoColor=white&amp;logo=openai" alt="OpenAI" /></a>
 <a href="https://console.groq.com/docs"><img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&amp;logoColor=white&amp;logo=groq" alt="Groq" /></a>
-<a href="https://github.com/openai/gpt-oss"><img src="https://img.shields.io/badge/GPT--OSS-6551F3?style=flat-square&amp;logoColor=white" alt="GPT-OSS" /></a>
 <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-7934D9?style=flat-square&amp;logoColor=white" alt="MCP" /></a>
 <a href="https://docs.tavily.com/"><img src="https://img.shields.io/badge/Tavily-2169F3?style=flat-square&amp;logoColor=white" alt="Tavily" /></a>
-<a href="https://pypi.org/project/ddgs/"><img src="https://img.shields.io/badge/DuckDuckGo%20Search-DE5833?style=flat-square&amp;logoColor=white&amp;logo=duckduckgo" alt="DuckDuckGo Search" /></a>
-<a href="https://www.alphavantage.co/documentation/"><img src="https://img.shields.io/badge/Alpha%20Vantage-E89A24?style=flat-square&amp;logoColor=white" alt="Alpha Vantage" /></a>
-<a href="https://platform.openai.com/docs/guides/prompt-engineering"><img src="https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=flat-square&amp;logoColor=white" alt="Prompt Engineering" /></a>
 <a href="https://github.com/yashpandey1234/Tarka-AI-"><img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square&amp;logoColor=white" alt="RAG" /></a>
-<a href="https://github.com/yashpandey1234/Self-RAG"><img src="https://img.shields.io/badge/Self--RAG-AB47BC?style=flat-square&amp;logoColor=white" alt="Self-RAG" /></a>
-<a href="https://github.com/yashpandey1234/Corrective-RAG"><img src="https://img.shields.io/badge/Corrective%20RAG-DB2777?style=flat-square&amp;logoColor=white" alt="Corrective RAG" /></a>
 <a href="https://github.com/yashpandey1234/RAG-HITL-SUBGRAPH"><img src="https://img.shields.io/badge/Human--in--the--Loop-7C3AED?style=flat-square&amp;logoColor=white" alt="Human-in-the-Loop" /></a>
-<a href="https://github.com/yashpandey1234/Memory-in-llms-"><img src="https://img.shields.io/badge/Agent%20Memory-2563EB?style=flat-square&amp;logoColor=white" alt="Agent Memory" /></a>
-<a href="https://github.com/yashpandey1234/langgraph-persistence-checkpointing"><img src="https://img.shields.io/badge/Checkpointing-0EA5E9?style=flat-square&amp;logoColor=white" alt="Checkpointing" /></a>
 
 </div>
 
 <div align="center">
-<h3>🔎 Retrieval, Knowledge & Vector Databases</h3>
+<h3>🔎 RAG &amp; Vector Databases</h3>
 
 <a href="https://github.com/facebookresearch/faiss"><img src="https://img.shields.io/badge/FAISS-0069AA?style=flat-square&amp;logoColor=white" alt="FAISS" /></a>
 <a href="https://docs.trychroma.com/"><img src="https://img.shields.io/badge/ChromaDB-D97706?style=flat-square&amp;logoColor=white" alt="ChromaDB" /></a>
 <a href="https://www.sbert.net/"><img src="https://img.shields.io/badge/Sentence%20Transformers-B7791F?style=flat-square&amp;logoColor=white&amp;logo=huggingface" alt="Sentence Transformers" /></a>
-<a href="https://pypdf.readthedocs.io/"><img src="https://img.shields.io/badge/PyPDF-B91C1C?style=flat-square&amp;logoColor=white" alt="PyPDF" /></a>
-<a href="https://www.sbert.net/"><img src="https://img.shields.io/badge/Embeddings-4F46E5?style=flat-square&amp;logoColor=white" alt="Embeddings" /></a>
-<a href="https://github.com/yashpandey1234/Tarka-AI-"><img src="https://img.shields.io/badge/Semantic%20Search-0D9488?style=flat-square&amp;logoColor=white" alt="Semantic Search" /></a>
 
 </div>
 
 <div align="center">
-<h3>🧠 Machine Learning, Deep Learning & NLP</h3>
+<h3>🧠 Machine Learning &amp; Data</h3>
 
 <a href="https://pytorch.org/docs/"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logoColor=white&amp;logo=pytorch" alt="PyTorch" /></a>
 <a href="https://www.tensorflow.org/learn"><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&amp;logoColor=white&amp;logo=tensorflow" alt="TensorFlow" /></a>
 <a href="https://keras.io/"><img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&amp;logoColor=white&amp;logo=keras" alt="Keras" /></a>
 <a href="https://scikit-learn.org/stable/"><img src="https://img.shields.io/badge/scikit--learn-E68A00?style=flat-square&amp;logoColor=white&amp;logo=scikitlearn" alt="scikit-learn" /></a>
 <a href="https://huggingface.co/docs/transformers"><img src="https://img.shields.io/badge/Transformers-E9A800?style=flat-square&amp;logoColor=white&amp;logo=huggingface" alt="Transformers" /></a>
-<a href="https://huggingface.co/docs/transformers/model_doc/bert"><img src="https://img.shields.io/badge/BERT-5B21B6?style=flat-square&amp;logoColor=white" alt="BERT" /></a>
-<a href="https://docs.opencv.org/"><img src="https://img.shields.io/badge/OpenCV-3476B8?style=flat-square&amp;logoColor=white&amp;logo=opencv" alt="OpenCV" /></a>
 <a href="https://www.nltk.org/"><img src="https://img.shields.io/badge/NLTK-6A994E?style=flat-square&amp;logoColor=white" alt="NLTK" /></a>
-<a href="https://spacy.io/"><img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&amp;logoColor=white&amp;logo=spacy" alt="spaCy" /></a>
-<a href="https://joblib.readthedocs.io/"><img src="https://img.shields.io/badge/Joblib-6D28D9?style=flat-square&amp;logoColor=white" alt="Joblib" /></a>
-<a href="https://github.com/yashpandey1234/Response-Revealer"><img src="https://img.shields.io/badge/TF--IDF-007A87?style=flat-square&amp;logoColor=white" alt="TF-IDF" /></a>
-<a href="https://github.com/yashpandey1234/Response-Revealer"><img src="https://img.shields.io/badge/LSTM-7957D5?style=flat-square&amp;logoColor=white" alt="LSTM" /></a>
-
-</div>
-
-<div align="center">
-<h3>📊 Data Analysis & Visualization</h3>
-
+<a href="https://docs.opencv.org/"><img src="https://img.shields.io/badge/OpenCV-3476B8?style=flat-square&amp;logoColor=white&amp;logo=opencv" alt="OpenCV" /></a>
 <a href="https://pandas.pydata.org/docs/"><img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logoColor=white&amp;logo=pandas" alt="Pandas" /></a>
 <a href="https://numpy.org/doc/"><img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logoColor=white&amp;logo=numpy" alt="NumPy" /></a>
 <a href="https://matplotlib.org/stable/"><img src="https://img.shields.io/badge/Matplotlib-245D87?style=flat-square&amp;logoColor=white" alt="Matplotlib" /></a>
-<a href="https://seaborn.pydata.org/"><img src="https://img.shields.io/badge/Seaborn-2A9D8F?style=flat-square&amp;logoColor=white" alt="Seaborn" /></a>
-<a href="https://jupyter.org/"><img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logoColor=white&amp;logo=jupyter" alt="Jupyter" /></a>
-<a href="https://github.com/yashpandey1234/CyberKavach-AI"><img src="https://img.shields.io/badge/Model%20Evaluation-6E40C9?style=flat-square&amp;logoColor=white" alt="Model Evaluation" /></a>
 
 </div>
 
@@ -417,78 +385,43 @@ I build prototypes that connect AI models, retrieval pipelines, workflow orchest
 <a href="https://dev.java/"><img src="https://img.shields.io/badge/Java-B07219?style=flat-square&amp;logoColor=white&amp;logo=openjdk" alt="Java" /></a>
 <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logoColor=white&amp;logo=cplusplus" alt="C++" /></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-C49000?style=flat-square&amp;logoColor=white&amp;logo=javascript" alt="JavaScript" /></a>
-<a href="https://go.dev/doc/"><img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&amp;logoColor=white&amp;logo=go" alt="Go" /></a>
-<a href="https://www.typescriptlang.org/docs/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logoColor=white&amp;logo=typescript" alt="TypeScript" /></a>
 <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/SQL-0F766E?style=flat-square&amp;logoColor=white" alt="SQL" /></a>
-<a href="https://yaml.org/"><img src="https://img.shields.io/badge/YAML-CA2727?style=flat-square&amp;logoColor=white&amp;logo=yaml" alt="YAML" /></a>
 
 </div>
 
 <div align="center">
-<h3>⚙️ Backend, APIs & Application Development</h3>
+<h3>⚙️ Backend, Web &amp; Databases</h3>
 
 <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logoColor=white&amp;logo=fastapi" alt="FastAPI" /></a>
-<a href="https://www.uvicorn.org/"><img src="https://img.shields.io/badge/Uvicorn-499848?style=flat-square&amp;logoColor=white" alt="Uvicorn" /></a>
 <a href="https://docs.pydantic.dev/"><img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&amp;logoColor=white&amp;logo=pydantic" alt="Pydantic" /></a>
 <a href="https://github.com/yashpandey1234/Voltora-AI"><img src="https://img.shields.io/badge/REST%20APIs-0057B8?style=flat-square&amp;logoColor=white" alt="REST APIs" /></a>
-<a href="https://jwt.io/"><img src="https://img.shields.io/badge/JWT-7B2CBF?style=flat-square&amp;logoColor=white&amp;logo=jsonwebtokens" alt="JWT" /></a>
-<a href="https://swagger.io/"><img src="https://img.shields.io/badge/Swagger-4B8B00?style=flat-square&amp;logoColor=white&amp;logo=swagger" alt="Swagger" /></a>
-<a href="https://requests.readthedocs.io/"><img src="https://img.shields.io/badge/Requests-336B87?style=flat-square&amp;logoColor=white" alt="Requests" /></a>
-<a href="https://www.python-httpx.org/"><img src="https://img.shields.io/badge/HTTPX-7551A6?style=flat-square&amp;logoColor=white" alt="HTTPX" /></a>
-<a href="https://nodejs.org/en/docs"><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logoColor=white&amp;logo=nodedotjs" alt="Node.js" /></a>
 <a href="https://docs.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&amp;logoColor=white&amp;logo=streamlit" alt="Streamlit" /></a>
 <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-187E9A?style=flat-square&amp;logoColor=white&amp;logo=react" alt="React" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logoColor=white&amp;logo=html5" alt="HTML5" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logoColor=white&amp;logo=css" alt="CSS3" /></a>
-<a href="https://vite.dev/"><img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logoColor=white&amp;logo=vite" alt="Vite" /></a>
-<a href="https://docs.github.com/en/get-started/writing-on-github"><img src="https://img.shields.io/badge/Markdown-334155?style=flat-square&amp;logoColor=white&amp;logo=markdown" alt="Markdown" /></a>
-
-</div>
-
-<div align="center">
-<h3>🗄️ Databases & Persistence</h3>
-
-<a href="https://dev.mysql.com/doc/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logoColor=white&amp;logo=mysql" alt="MySQL" /></a>
-<a href="https://www.mongodb.com/docs/"><img src="https://img.shields.io/badge/MongoDB-278B49?style=flat-square&amp;logoColor=white&amp;logo=mongodb" alt="MongoDB" /></a>
+<a href="https://nodejs.org/en/docs"><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logoColor=white&amp;logo=nodedotjs" alt="Node.js" /></a>
 <a href="https://sqlite.org/docs.html"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logoColor=white&amp;logo=sqlite" alt="SQLite" /></a>
 <a href="https://docs.sqlalchemy.org/"><img src="https://img.shields.io/badge/SQLAlchemy-B63324?style=flat-square&amp;logoColor=white&amp;logo=sqlalchemy" alt="SQLAlchemy" /></a>
-<a href="https://github.com/yashpandey1234/langgraph-persistence-checkpointing"><img src="https://img.shields.io/badge/State%20Persistence-6D28D9?style=flat-square&amp;logoColor=white" alt="State Persistence" /></a>
+<a href="https://dev.mysql.com/doc/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logoColor=white&amp;logo=mysql" alt="MySQL" /></a>
+<a href="https://www.mongodb.com/docs/"><img src="https://img.shields.io/badge/MongoDB-278B49?style=flat-square&amp;logoColor=white&amp;logo=mongodb" alt="MongoDB" /></a>
 
 </div>
 
 <div align="center">
-<h3>☁️ Cloud, DevOps & Engineering Tools</h3>
+<h3>☁️ Cloud, Tools &amp; Infrastructure</h3>
 
 <a href="https://docs.aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-D97706?style=flat-square&amp;logoColor=white" alt="AWS" /></a>
 <a href="https://cloud.google.com/docs"><img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&amp;logoColor=white&amp;logo=googlecloud" alt="Google Cloud" /></a>
-<a href="https://cloud.google.com/vertex-ai/docs"><img src="https://img.shields.io/badge/Vertex%20AI-3367D6?style=flat-square&amp;logoColor=white&amp;logo=googlecloud" alt="Vertex AI" /></a>
 <a href="https://docs.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logoColor=white&amp;logo=docker" alt="Docker" /></a>
 <a href="https://kubernetes.io/docs/"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logoColor=white&amp;logo=kubernetes" alt="Kubernetes" /></a>
 <a href="https://www.kernel.org/doc/"><img src="https://img.shields.io/badge/Linux-444444?style=flat-square&amp;logoColor=white&amp;logo=linux" alt="Linux" /></a>
 <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logoColor=white&amp;logo=git" alt="Git" /></a>
-<a href="https://docs.github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logoColor=white&amp;logo=github" alt="GitHub" /></a>
-<a href="https://code.visualstudio.com/docs"><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&amp;logoColor=white" alt="VS Code" /></a>
-<a href="https://docs.pytest.org/"><img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&amp;logoColor=white&amp;logo=pytest" alt="Pytest" /></a>
-<a href="https://pypi.org/project/python-dotenv/"><img src="https://img.shields.io/badge/python--dotenv-59732D?style=flat-square&amp;logoColor=white" alt="python-dotenv" /></a>
+<a href="https://github.com/yashpandey1234/Virtualization_Vm-Migaration-Project"><img src="https://img.shields.io/badge/VMware%20ESXi-607078?style=flat-square&amp;logoColor=white&amp;logo=vmware" alt="VMware ESXi" /></a>
+<a href="https://docs.openstack.org/"><img src="https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&amp;logoColor=white&amp;logo=openstack" alt="OpenStack" /></a>
 
 </div>
 
 <div align="center">
-<h3>🖥️ Virtualization & VM Migration — exposure</h3>
 
-<a href="https://github.com/yashpandey1234/Virtualization_Vm-Migaration-Project"><img src="https://img.shields.io/badge/VMware%20ESXi-607078?style=flat-square&amp;logoColor=white&amp;logo=vmware" alt="VMware ESXi" /></a>
-<a href="https://github.com/yashpandey1234/Virtualization_Vm-Migaration-Project"><img src="https://img.shields.io/badge/vCenter-64748B?style=flat-square&amp;logoColor=white&amp;logo=vmware" alt="vCenter" /></a>
-<a href="https://docs.openstack.org/"><img src="https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&amp;logoColor=white&amp;logo=openstack" alt="OpenStack" /></a>
-<a href="https://docs.openstack.org/nova/"><img src="https://img.shields.io/badge/Nova-B91C1C?style=flat-square&amp;logoColor=white" alt="Nova" /></a>
-<a href="https://docs.openstack.org/neutron/"><img src="https://img.shields.io/badge/Neutron-0D9488?style=flat-square&amp;logoColor=white" alt="Neutron" /></a>
-<a href="https://docs.openstack.org/cinder/"><img src="https://img.shields.io/badge/Cinder-9333EA?style=flat-square&amp;logoColor=white" alt="Cinder" /></a>
-<a href="https://docs.openstack.org/glance/"><img src="https://img.shields.io/badge/Glance-D97706?style=flat-square&amp;logoColor=white" alt="Glance" /></a>
-<a href="https://docs.openstack.org/keystone/"><img src="https://img.shields.io/badge/Keystone-2563EB?style=flat-square&amp;logoColor=white" alt="Keystone" /></a>
-<a href="https://github.com/yashpandey1234/Virtualization_Vm-Migaration-Project"><img src="https://img.shields.io/badge/vJailbreak-6F42C1?style=flat-square&amp;logoColor=white" alt="vJailbreak" /></a>
-<a href="https://github.com/yashpandey1234/Virtualization_Vm-Migaration-Project"><img src="https://img.shields.io/badge/VDDK-475569?style=flat-square&amp;logoColor=white" alt="VDDK" /></a>
-<a href="https://github.com/yashpandey1234/Virtualization_Vm-Migaration-Project"><img src="https://img.shields.io/badge/CBT-0F766E?style=flat-square&amp;logoColor=white" alt="CBT" /></a>
-<a href="https://libguestfs.org/virt-v2v.1.html"><img src="https://img.shields.io/badge/virt--v2v-0E7490?style=flat-square&amp;logoColor=white" alt="virt-v2v" /></a>
-<a href="https://github.com/yashpandey1234/Virtualization_Vm-Migaration-Project"><img src="https://img.shields.io/badge/VMDK%20%2F%20QCOW2-7C3AED?style=flat-square&amp;logoColor=white" alt="VMDK / QCOW2" /></a>
+<sub>VMware, OpenStack and VM migration: learning and internship exposure.</sub>
 
 </div>
 
@@ -603,6 +536,7 @@ I build prototypes that connect AI models, retrieval pipelines, workflow orchest
 <a href="https://www.linkedin.com/in/yash-pandey-4a35ba281/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logoColor=white&amp;logo=linkedin" alt="LinkedIn" /></a>
 <a href="https://github.com/yashpandey1234"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logoColor=white&amp;logo=github" alt="GitHub" /></a>
 <a href="https://leetcode.com/u/princeofjaunpur12/"><img src="https://img.shields.io/badge/LeetCode-DB8A00?style=for-the-badge&amp;logoColor=white&amp;logo=leetcode" alt="LeetCode" /></a>
+<a href="https://www.linkedin.com/in/yash-pandey-4a35ba281/"><img src="https://img.shields.io/badge/Contact-DB2777?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Contact via LinkedIn" /></a>
 
 <!-- Optional: add a dedicated public portfolio contact alias after checking privacy settings:
 <a href="mailto:YOUR_PUBLIC_PROFESSIONAL_EMAIL"><img src="https://img.shields.io/badge/Professional%20Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Professional email" /></a>
@@ -613,3 +547,17 @@ I build prototypes that connect AI models, retrieval pipelines, workflow orchest
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;section=footer&amp;color=0:172554,45:6D28D9,100:0891B2" alt="Indigo and cyan gradient footer" />
 
 </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
